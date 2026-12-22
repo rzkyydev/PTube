@@ -14,6 +14,8 @@
 
 ---
 
+![PTube main window](assets/screenshot.png)
+
 ## What is PTube?
 
 PTube is a simple desktop application that turns a static PNG image into a reactive avatar. You upload pictures for different expressions and moods — idle, speaking, blinking, mute — and PTube watches your microphone and switches between them in real time.
@@ -520,7 +522,7 @@ PTube accesses only your microphone. It does not access your camera, contacts, f
 
 ## Visuals
 
-No screenshots are included yet. Launch PTube to see the interface — it is designed to be immediately understandable without any explanation.
+Launch PTube to see the interface — it is designed to be immediately understandable without any explanation.
 
 ---
 
